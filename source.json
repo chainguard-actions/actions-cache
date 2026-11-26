@@ -1,6 +1,16 @@
 {
   "owner": "actions",
   "repo": "cache",
-  "version": "",
-  "url": "https://github.com/actions/cache"
+  "version": "v2",
+  "commit_sha": "8492260343ad570701412c2f464a5877dc76bace",
+  "url": "https://github.com/actions/cache",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
+  "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
+  "test_agent_version": "2",
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/actions/cache/v2/sha256-b582ad4bc17653c807a8034da5339b0ed1de1d63d508d02eb7fe332eb4ac1f21.tar.gz",
+    "sha256": "b582ad4bc17653c807a8034da5339b0ed1de1d63d508d02eb7fe332eb4ac1f21",
+    "size_bytes": 1021969
+  }
 }
